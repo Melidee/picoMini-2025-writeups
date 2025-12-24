@@ -1,0 +1,1 @@
+cat server.log | grep FLAGPART | cut -d' '  -f5-6 | uniq | head -n 4 | tr -d "\n"
